@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minha Loja - Início</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Minha Loja</a>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="#" id="open-cart">Carrinho <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Bem-vindo(a) à Minha Loja</h1>
+      <p>Loja exemplo estática hospedada no GitHub Pages.</p>
+      <a class="btn" href="produtos.html">Ver Produtos</a>
+    </section>
+  </main>
+
+  <!-- Drawer do Carrinho -->
+  <div id="cart-drawer" class="cart-drawer hidden">
+    <div class="cart-header">
+      <h3>Seu carrinho</h3>
+      <button id="close-cart" class="btn-small">Fechar</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div>Subtotal: <strong id="cart-subtotal">R$ 0,00</strong></div>
+      <div class="cart-actions">
+        <button id="checkout-whatsapp" class="btn">Finalizar via WhatsApp</button>
+        <button id="checkout-mail" class="btn-ghost">Enviar por e-mail</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
