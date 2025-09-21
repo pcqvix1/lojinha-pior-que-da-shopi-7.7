@@ -1,48 +1,62 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Minha Loja - Início</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Loja Online</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="index.html">Minha Loja</a>
-      <nav>
-        <a href="index.html">Início</a>
-        <a href="produtos.html">Produtos</a>
-        <a href="#" id="open-cart">Carrinho <span id="cart-count">0</span></a>
-      </nav>
-    </div>
+
+  <!-- Header -->
+  <header>
+    <h1>Minha Loja Online</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="#">Contato</a>
+    </nav>
   </header>
 
+  <!-- Banner -->
+  <section class="banner">
+    <h2>Promoção de Lançamento!</h2>
+    <p>Descontos incríveis em diversos produtos 🚀</p>
+    <button>Ver Ofertas</button>
+  </section>
+
+  <!-- Produtos -->
   <main class="container">
-    <section class="hero">
-      <h1>Bem-vindo(a) à Minha Loja</h1>
-      <p>Loja exemplo estática hospedada no GitHub Pages.</p>
-      <a class="btn" href="produtos.html">Ver Produtos</a>
-    </section>
+    <div class="product">
+      <img src="https://via.placeholder.com/250" alt="Produto 1">
+      <h3>Produto 1</h3>
+      <p class="price">R$ 99,90</p>
+      <button>Comprar</button>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/250" alt="Produto 2">
+      <h3>Produto 2</h3>
+      <p class="price">R$ 149,90</p>
+      <button>Comprar</button>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/250" alt="Produto 3">
+      <h3>Produto 3</h3>
+      <p class="price">R$ 59,90</p>
+      <button>Comprar</button>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/250" alt="Produto 4">
+      <h3>Produto 4</h3>
+      <p class="price">R$ 199,90</p>
+      <button>Comprar</button>
+    </div>
   </main>
 
-  <!-- Drawer do Carrinho -->
-  <div id="cart-drawer" class="cart-drawer hidden">
-    <div class="cart-header">
-      <h3>Seu carrinho</h3>
-      <button id="close-cart" class="btn-small">Fechar</button>
-    </div>
-    <div id="cart-items" class="cart-items"></div>
-    <div class="cart-footer">
-      <div>Subtotal: <strong id="cart-subtotal">R$ 0,00</strong></div>
-      <div class="cart-actions">
-        <button id="checkout-whatsapp" class="btn">Finalizar via WhatsApp</button>
-        <button id="checkout-mail" class="btn-ghost">Enviar por e-mail</button>
-      </div>
-    </div>
-  </div>
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2025 Minha Loja Online - Todos os direitos reservados.</p>
+  </footer>
 
-  <script src="js/products.js"></script>
-  <script src="js/cart.js"></script>
 </body>
 </html>
